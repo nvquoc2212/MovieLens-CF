@@ -1,0 +1,4 @@
+part,rows,users,movies
+test,15422,610,5556
+train,70316,610,7525
+validation,15098,610,5129

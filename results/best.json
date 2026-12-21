@@ -1,0 +1,13 @@
+{
+  "K": {
+    "U_cosine": 20,
+    "U_pearson": 75,
+    "I_cosine": 50,
+    "I_pearson": 100
+  },
+  "pair": [
+    "U_cosine",
+    "I_cosine"
+  ],
+  "alpha": 0.4
+}
